@@ -1,0 +1,13 @@
+[
+  {
+    "nombre": "Libro de JavaScript",
+    "precio": 30,
+    "stock": 12
+  },
+  {
+    "nombre": "Ebook Node.js",
+    "precio": 15,
+    "stock": 999,
+    "tamañoDescarga": 45
+  }
+]
